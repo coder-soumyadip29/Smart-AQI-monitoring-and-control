@@ -1,0 +1,12 @@
+# secrets - NEVER commit these
+backend/secrets/*.json
+backend/.env
+frontend/.env
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+# node
+node_modules/
+dist/

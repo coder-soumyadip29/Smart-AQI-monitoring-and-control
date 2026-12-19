@@ -1,0 +1,12 @@
+{
+  "rules": {
+    ".read": true,
+    ".write": true,
+    "sensor_data": {
+      ".indexOn": ["node_id", "timestamp"]
+    },
+    "alerts": {
+      ".indexOn": ["timestamp"]
+    }
+  }
+}
